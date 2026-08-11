@@ -41,45 +41,44 @@ The dataset (`dataset_olympics.csv`) contains **~70,000 rows** and **15 columns*
 
 **Age Distribution**
 
-![Age Distribution](images/age_distribution.png)
+<img width="868" height="471" alt="Image" src="https://github.com/user-attachments/assets/cfc4b34f-de86-4386-829b-f4f385d5bf39" />
 
 **Gender Distribution**
 
-![Gender Distribution](images/gender_distribution.png)
+<img width="558" height="548" alt="Image" src="https://github.com/user-attachments/assets/860ba26e-ee07-45fd-847d-f360e43bfda9" />
 
 **Medal Distribution**
 
-![Medal Distribution](images/medal_distribution.png)
-
+<img width="704" height="471" alt="Image" src="https://github.com/user-attachments/assets/294d00b2-8c84-486f-ac35-faadf4dfd12f" />
 ### Outlier Detection
 
 | Age | Height | Weight |
 |---|---|---|
-| ![Age Boxplot](images/age_boxplot.png) | ![Height Boxplot](images/height_boxplot.png) | ![Weight Boxplot](images/weight_boxplot.png) |
+|<img width="520" height="432" alt="Image" src="https://github.com/user-attachments/assets/1d592019-358a-456c-952d-60eee94a1045" />| <img width="520" height="432" alt="Image" src="https://github.com/user-attachments/assets/b8e9dc75-704a-43f2-b6bb-5cc72217020d" /> | <img width="520" height="432" alt="Image" src="https://github.com/user-attachments/assets/7d5fd674-839f-445e-a4e7-6599f1c84213" /> |
 
 ### Bivariate Analysis
 
 **Country vs Medals (Top 50)**
 
-![Country vs Medals](images/country_vs_medals.png)
+<img width="2490" height="1489" alt="Image" src="https://github.com/user-attachments/assets/9b6c84f3-5265-4b12-8fbc-8ff2acc4ad46" />
 
 **Gender vs Medals**
 
-![Gender vs Medals](images/gender_vs_medals.png)
+<img width="2490" height="1489" alt="Image" src="https://github.com/user-attachments/assets/002a52b6-a313-441a-b0c4-5aae24ab2f27" />
 
 **Sports vs Medals (Top 20)**
 
-![Sports vs Medals](images/sports_vs_medals.png)
+<img width="2490" height="1489" alt="Image" src="https://github.com/user-attachments/assets/9b6c84f3-5265-4b12-8fbc-8ff2acc4ad46" />
 
 ### Multivariate Analysis
 
 **Pairplot — Age, Height, Weight by Gender**
 
-![Pairplot](images/pairplot.png)
+<img width="809" height="770" alt="Image" src="https://github.com/user-attachments/assets/ad10113a-adb3-4219-9b1e-71d8571d0831" />
 
 **Correlation Heatmap**
 
-![Correlation Heatmap](images/correlation_heatmap.png)
+<img width="625" height="537" alt="Image" src="https://github.com/user-attachments/assets/7e1c82f7-fd1b-40e5-9fca-807f7dcba972" />
 
 ## 🔍 Key Observations
 
