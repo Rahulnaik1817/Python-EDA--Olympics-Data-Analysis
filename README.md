@@ -50,6 +50,8 @@ The dataset (`dataset_olympics.csv`) contains **~70,000 rows** and **15 columns*
 **Medal Distribution**
 
 <img width="704" height="471" alt="Image" src="https://github.com/user-attachments/assets/294d00b2-8c84-486f-ac35-faadf4dfd12f" />
+
+
 ### Outlier Detection
 
 | Age | Height | Weight |
