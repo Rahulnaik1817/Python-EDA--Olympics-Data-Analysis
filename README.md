@@ -102,7 +102,7 @@ The dataset (`dataset_olympics.csv`) contains **~70,000 rows** and **15 columns*
 
 1. Clone the repository
    ```bash
-   git clone https://github.com/<your-username>/olympics-data-analysis.git
+   git clone https://github.com/Rahulnaik1817/olympics-data-analysis.git
    cd olympics-data-analysis
    ```
 
@@ -148,4 +148,5 @@ olympics-data-analysis/
 
 ## 📄 License
 
-This project is open source and available under the [MIT License](LICENSE).
+This project is intended for educational and portfolio purposes.
+
